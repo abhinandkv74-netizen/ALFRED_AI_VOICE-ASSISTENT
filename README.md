@@ -25,44 +25,6 @@ The project combines voice interaction, automation, and AI-powered assistance to
 - Voice recognition technologies
 - Windows
 
-💻 Installation and Setup
-
-1. Clone the Repository
-
-git clone YOUR_GITHUB_REPOSITORY_URL
-
-2. Open the Project
-
-Open the Alfred project folder in Visual Studio Code.
-
-3. Install Python
-
-Make sure Python is installed on your Windows computer.
-
-Check the installation:
-
-python --version
-
-4. Install Dependencies
-
-If a "requirements.txt" file is included:
-
-pip install -r requirements.txt
-
-5. Configure Gemini API
-
-Alfred uses the Gemini API for AI-powered responses.
-
-1. Get your Gemini API key.
-2. Configure it using an environment variable named "GEMINI_API_KEY".
-3. Keep your API key private. Never upload it to GitHub.
-
-6. Run Alfred
-
-Execute the following command in the VS Code terminal:
-
-python main.py
-
 🎙️ Example Voice Commands
 
 Voice Command| Action
